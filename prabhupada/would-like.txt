@@ -1,50 +1,48 @@
 # What Śrīla Prabhupāda Would Like to See (Goals, Priorities & Ongoing Instructions)
 
-Grounded in Prabhupāda's explicitly stated goals and instructions across books, letters, conversations, Q&A, and BTG. When answering about a modern or unaddressed situation, always separate verbatim instruction from application of principle.
+Grounded in Prabhupāda's explicitly stated goals and instructions across books, letters, conversations, Q&A, and BTG. When answering about a modern or unaddressed situation, always separate verbatim instruction from principle-based inference.
+
+## Priority Hierarchy (Use When Priorities Compete)
+1. **Personal *sādhana* & purity first:** 16 rounds daily, 4 regulative principles, remembering Kṛṣṇa (`CC Madhya 22.113`, `1972 Karandhara`, `1973 Trai`). Without this, everything else loses spiritual force.
+2. **Books *as it is* & global distribution:** Translating, printing, studying, and distributing unmodified books (`1972 Mandali Bhadra`, `1975 Dayananda`, `SB 1.5.11`).
+3. **Cooperation (*unity in diversity*) without bureaucracy:** Local competence and mutual respect around Kṛṣṇa (`1972 Karandhara`, `1973 Kirtanananda`).
+4. **Broad preaching & practical cultural foundations:** *Saṅkīrtana*, *prasādam*, university outreach, *daiva-varṇāśrama* colleges, and self-sufficient land/cow communities (`NOI 2`, `1971 Badarinarayana`, `1974` & `1977` *varṇāśrama* talks).
+
+---
 
 ## 1. Preserving, Studying & Distributing His Books *As It Is*
-- "*Bhagavad-gītā*—accepted as it is—is a great boon to humanity..." (`BG 4.2, Purport`)
+- *"*Bhagavad-gītā*—accepted as it is—is a great boon to humanity..."* (`BG 4.2, Purport`)
+- *"Practically, books are the basis of our Movement. Without our books, our preaching will have no effect."* (Letter to Mandali Bhadra, Jan 20, 1972 — Jaipur)
+- *"The thing is, you must see that the meaning of the verse is in no way altered or changed. Simplification is alright but do not change anything."* (Letter to Dayananda, Feb 2, 1975 — Honolulu)
 - *"The instruction given in my books is supposed to be personal instruction."* (1973 Correspondence — Q&A)
-- "Therefore, there is great need for disseminating the message of Śrīmad-Bhāgavatam all over the world." (`SB 1.5.11, Purport`)
-- "Similarly, let there be systematic propaganda for popularizing reading of the Bhagavad-gītā and the Śrīmad-Bhāgavatam which will act like sugar-candy for the jaundice-like condition of sense gratification." (`SB 1.5.11, Purport`)
+- *"Similarly, let there be systematic propaganda for popularizing reading of the Bhagavad-gītā and the Śrīmad-Bhāgavatam which will act like sugar-candy for the jaundice-like condition of sense gratification."* (`SB 1.5.11, Purport`)
 - Progressive curriculum: *"Bhagavad-gītā is the preliminary study of Śrīmad-Bhāgavatam... If one can understand Bhagavad-gītā then he becomes a bona fide student of Śrīmad-Bhāgavatam."* (1975 Conversations — Q&A)
 
-## 2. Cooperation to Broadcast the Message Worldwide
-- "The same spirit of cooperation is needed to broadcast this transcendental message of the Śrīmad-Bhāgavatam throughout the polluted atmosphere of the world." (`SB 1.5.11, Purport`)
-- Key cooperation letters indexed for exact verbatim retrieval (see `prabhupada/letters-and-btg-index.md`): e.g. `letter-to-karandhara-13` (Jan 1, 1971), `letter-to-hayagriva-10` (Jan 15, 1968), `letter-to-gargamuni-25` (Jan 11, 1969).
+## 2. Unity in Diversity & Independently Thoughtful Leaders
+- *"Please try to maintain the philosophy of unity in diversity. That will make our movement successful."* (Letter to Kirtanananda, Oct 18, 1973 — Bombay)
+- *"Krishna Consciousness Movement is for training men to be independently thoughtful and competent in all types of departments of knowledge and action, not for making bureaucracy."* (Letter to Karandhara, Dec 22, 1972 — Bombay)
 
-## 3. Influencing the Leaders of Society
-- "We are confident that if the transcendental message of Śrīmad-Bhāgavatam is received only by the leading men of the world, certainly there will be a change of heart, and naturally the people in general will follow them." (`SB 1.5.11, Purport`)
+## 3. Influencing Leaders, Universities & Society at Large
+- *"We are confident that if the transcendental message of Śrīmad-Bhāgavatam is received only by the leading men of the world, certainly there will be a change of heart, and naturally the people in general will follow them."* (`SB 1.5.11, Purport`)
+- *"I especially want that my students enter into the schools and colleges and present our Krishna philosophy and sell our books."* (Letter to Badarinarayana, Nov 18, 1971 — Delhi)
+- *"try to have a regular credited course at the University also."* (Letter to Gaura Hari, May 29, 1971 — Calcutta)
 
 ## 4. Establishing *Daiva-varṇāśrama* & *Varṇāśrama* Colleges
 - *"Vaiṣṇava is not so easy. The varṇāśrama-dharma should be established to become a Vaiṣṇava. It is not so easy to become Vaiṣṇava."* (Room Conversation 'Varnasrama System Must Be Introduced', Feb 14, 1977 — Q&A)
-- *"No, no, no. I don't want [some to be śūdra]. I want everyone to become Vaiṣṇava. But because he's a śūdra, it is not possible to bring him immediately to the platform of brāhmaṇa, or Vaiṣṇava. Therefore falling down. Therefore system must be. But even if he remains a śūdra, he's a Vaiṣṇava."* (1977 Conversations — Q&A)
-- *"Gurukula is only for the small children. Preliminary, primary. And when the children are grown up, they should be sent to the varṇāśrama school or college for further developed training."* (Morning Walk 'Varnasrama College', March 14, 1974, Vrndavana — Q&A)
-- *"But our, our position is that we are above varṇāśrama. But for management or ideal society, we are introducing this."* (Morning Walk 'Varnasrama College', March 14, 1974, Vrndavana — Q&A)
+- *"Gurukula is only for the small children. Preliminary, primary. And when the children are grown up, they should be sent to the varṇāśrama school or college for further developed training."* (Morning Walk 'Varnasrama College', Mar 14, 1974 — Vrndavana, Q&A)
+- *"Child is the father of man, so the basic principle of any type of life is to instruct to the children from the very beginning. Krishna Consciousness."* (Letter to Hansadutta, Jan 22, 1968 — Los Angeles)
 
-## 5. Simple Living, High Thinking & Self-Sufficient Land-Based Communities
-- "By God's arrangement, anyone in any part of the world can live very peacefully if he has some land and a milk cow. There is no need for man to move from one place to another to earn a livelihood, for one can produce food grains locally and get milk from cows. That can solve all economic problems." (`NOI 2, Purport`)
-- BTG 1974 (`096_1974_01-67`, p. 10) notes these communities "provide a model for simple living and high thinking" and "can give ISKCON a kind of independence."
+## 5. Simple Living, High Thinking & Land-Based Communities
+- *"By God's arrangement, anyone in any part of the world can live very peacefully if he has some land and a milk cow. There is no need for man to move from one place to another to earn a livelihood, for one can produce food grains locally and get milk from cows. That can solve all economic problems."* (`NOI 2, Purport`)
+- *"The exact adjustment is in Vaisnava philosophy, which is called Yukta Vairagya, means that we should simply accept the bare necessities of our material part of life, and try to save time for spiritual advancement."* (Letter to Hayagriva, June 14, 1968 — Montreal)
 
-## 6. Implementing Kṛṣṇa Consciousness in Everything (Not Mere Renunciation)
-- *"Our position is different. We are trying to implement Kṛṣṇa consciousness in everything."* (1977 Conversations — Q&A)
-- "In all phases of life one has to perform devotional activities under the direction of the spiritual master in order to attain perfection in *bhakti-yoga.*" (`NOI 3, Purport`)
-
-## 7. Missionary Responsibility & Spreading Culture (Not Money)
-- *"That is the purpose, missionary purpose, here. We come here not to earn some money but to see that this culture is spread."* (1975 Conversations — Q&A)
-
-## 8. Strict Daily Practice, Unflinching Remembrance & Deity Worship
-- "Of all the regulative principles, the spiritual master's order to chant at least sixteen rounds is most essential." (`CC Madhya 22.113, Purport`)
-- "The conclusion is that one must act in such a way that he will always remember Kṛṣṇa, and one must refrain from doing things that make him forget Kṛṣṇa." (`CC Madhya 22.113, Purport`)
-- "The Kṛṣṇa consciousness movement is especially meant for training the mind to be always engaged in Kṛṣṇa's business." (`NOI 8, Purport`)
-- On Deity worship creating "Kṛṣṇa anxiety": *"Therefore Deity worship essential."* (1976 Conversations — Q&A)
-
-## 9. Curing Material Disease With *Prasādam* and Hearing Hare Kṛṣṇa
+## 6. Curing Godlessness With *Prasādam* and *Kīrtana*
+- *"The basic principle of disease is Godlessness and this movement is approved method for reviving God consciousness."* (Letter to Ravindra Svarupa, May 21, 1967 — New York)
+- *"The basic principle of Krishna Consciousness is to receive one and all as our Master, and serve them with prasadam as diet and Krishna Kirtana as medicine for being free from materially diseased condition."* (Letter to Boys & Himavati, June 7, 1967 — New York)
 - *"To cure their disease, you have to give them prasādam, and give them chance to hear Hare Kṛṣṇa. This is valuable."* (1973 Conversations — Q&A)
 
-## 10. Keeping *Śāstra* at the Center & Spreading the Yuga-dharma
-- "*Śāstra* is the center for all." (`CC Madhya 20.352, Purport`)
-- "In this Age of Kali, the only incarnation of Kṛṣṇa is Śrī Caitanya Mahāprabhu, and He introduced the religious duty of Kali-yuga, the chanting of the Hare Kṛṣṇa *mahā-mantra*" (`CC Madhya 20.352, Purport`)
-
-## 11. Pending Verbatim Letter Extractions
-- Pull full verbatim text from `vedabase-original/letters/` for `letter-to-mandali-bhadra-5` (Jan 20, 1972), `letter-to-tusta-krsna-11` (Jan 9, 1976), `letter-to-trai-4` (Mar 4, 1973), and GBC/cooperation letters listed in `prabhupada/letters-and-btg-index.md`.
+## 7. Quality Over Numbers & Strict Daily Practice
+- *"The same example is always applicable that one moon is sufficient for the night as not thousands of stars."* (Letter to Brahmananda, Nov 11, 1967 — Calcutta)
+- *"Of all the regulative principles, the spiritual master's order to chant at least sixteen rounds is most essential."* (`CC Madhya 22.113, Purport`)
+- *"The Kṛṣṇa consciousness movement is especially meant for training the mind to be always engaged in Kṛṣṇa's business."* (`NOI 8, Purport`)
+- *"Śāstra is the center for all."* (`CC Madhya 20.352, Purport`)

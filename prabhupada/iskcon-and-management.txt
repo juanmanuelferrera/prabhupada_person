@@ -1,28 +1,43 @@
 # ISKCON, Management & Cooperation — Distilled From Actual Letters
 
-All excerpts below are verbatim from `/Volumes/VedabaseWork/git_projects/vedabase-original/letters/` (original pre-revision editions).
+All quoted excerpts below are verbatim from `/Volumes/VedabaseWork/git_projects/vedabase-original/letters/` and `vedabase.cc` (original pre-revision editions).
 
 ## 1. Do Not Centralize; No Bureaucracy (Letter to Karandhara, Dec 22, 1972 — Bombay)
-- "I do not at all approve of such plan. Do not centralize anything. Each temple must remain independent and self-sufficient. That was my plan from the very beginning, why you are thinking otherwise? Once before you wanted to do something centralizing with your GBC meeting, and if I did not interfere the whole thing would have been killed. Do not think in this way of big corporation, big credits, centralization—these are all nonsense proposals."
-- "Only thing I wanted was that books printing and distribution should be centralized, therefore I appointed you and Bali Mardan to do it. Otherwise, management, everything, should be done locally by local men. Accounts must be kept, things must be in order and lawfully done, but that should be each temple's concern, not yours."
-- "Krishna Consciousness Movement is for training men to be independently thoughtful and competent in all types of departments of knowledge and action, not for making bureaucracy. Once there is bureaucracy the whole thing will be spoiled. There must be always individual striving and work and responsibility, competitive spirit, not that one shall dominate and distribute benefits to the others and they do nothing but beg from you and you provide."
+- *"I do not at all approve of such plan. Do not centralize anything. Each temple must remain independent and self-sufficient. That was my plan from the very beginning, why you are thinking otherwise? Once before you wanted to do something centralizing with your GBC meeting, and if I did not interfere the whole thing would have been killed. Do not think in this way of big corporation, big credits, centralization—these are all nonsense proposals."*
+- *"Only thing I wanted was that books printing and distribution should be centralized, therefore I appointed you and Bali Mardan to do it. Otherwise, management, everything, should be done locally by local men. Accounts must be kept, things must be in order and lawfully done, but that should be each temple's concern, not yours."*
+- *"Krishna Consciousness Movement is for training men to be independently thoughtful and competent in all types of departments of knowledge and action, not for making bureaucracy. Once there is bureaucracy the whole thing will be spoiled. There must be always individual striving and work and responsibility, competitive spirit, not that one shall dominate and distribute benefits to the others and they do nothing but beg from you and you provide."*
 
 ## 2. Leaders Must Follow Strictly Themselves (Letter to Karandhara, Dec 22, 1972 — Bombay)
-- "The whole problem is they are not following the regulative principles, that I can detect. Without this, enthusiasm will be lacking. Even mechanically following, and if he gets gradually understanding from the class, he will come to the point of spontaneous enthusiasm."
-- "So I do not think the leaders are themselves following, nor they are seeing the others are following strictly. That must be rectified at once. Each centre remain independent, that's all right, but the president and other officers must themselves follow and see the others are following the regulative principles carefully."
+- *"The whole problem is they are not following the regulative principles, that I can detect. Without this, enthusiasm will be lacking. Even mechanically following, and if he gets gradually understanding from the class, he will come to the point of spontaneous enthusiasm."*
+- *"So I do not think the leaders are themselves following, nor they are seeing the others are following strictly. That must be rectified at once. Each centre remain independent, that's all right, but the president and other officers must themselves follow and see the others are following the regulative principles carefully."*
 
 ## 3. Unity in Diversity & Not Fighting (Letter to Kirtanananda, Oct 18, 1973 — Bombay)
-- "Our Gaudiya Math people fought with one another after the demise of Guru Maharaja but my disciples have already begun fighting even in my presence. So I am greatly concerned about it."
-- "Material nature means dissension and disagreement, especially in this Kali yuga. But, for this Krsna consciousness movement its success will depend on agreement, even though there are varieties of engagements. In the material world there are varieties, but there is no agreement. In the spiritual world there are varieties, but there is agreement. That is the difference."
-- "if we keep Krsna in the center, then there will be agreement in varieties. This is called unity in diversity."
-- "But, if we fight on account of diversity, then it is simply the material platform. Please try to maintain the philosophy of unity in diversity. That will make our movement successful."
+- *"Our Gaudiya Math people fought with one another after the demise of Guru Maharaja but my disciples have already begun fighting even in my presence. So I am greatly concerned about it."*
+- *"Material nature means dissension and disagreement, especially in this Kali yuga. But, for this Krsna consciousness movement its success will depend on agreement, even though there are varieties of engagements. In the material world there are varieties, but there is no agreement. In the spiritual world there are varieties, but there is agreement. That is the difference."*
+- *"if we keep Krsna in the center, then there will be agreement in varieties. This is called unity in diversity. ... But, if we fight on account of diversity, then it is simply the material platform. Please try to maintain the philosophy of unity in diversity. That will make our movement successful."*
 
-## 4. Purity Is the Force (Letter to Trai, Mar 4, 1973 — India)
-- "But now they must keep very clean and never break the regulated principles. Purity is the force and if the people in general notice that we are clean both inside and outside that is to our credit."
+## 4. Quality & Purity Over Numerical Strength
+- **Letter to Trai (Mar 4, 1973 — India):**
+  - *"But now they must keep very clean and never break the regulated principles. Purity is the force and if the people in general notice that we are clean both inside and outside that is to our credit."*
+- **Letter to Brahmananda (Nov 11, 1967 — Calcutta):**
+  - *"The same example is always applicable that one moon is sufficient for the night as not thousands of stars."*
+- **Lecture (Apr 12, 1969 — New York, `690412le-new-york`):**
+  - *"We don't want any numerical strength. We want one sincere..."*
 
-## 5. Householder Financial Standard: 50% / 25% / 25% (1968 Letters)
-- "the householder should spare at least 50% of income for the society. That is the standard distribution of money example set by our predecessors, Srila Rupa Goswami, and Srila Sanatana Goswami. ... Srila Rupa Goswami used to distribute his money as follows: 50% for Krishna, 25% for relatives, and [25% for personal emergencies]." (1968 Letter — `vedabase-original/letters/1968.md`)
+## 5. Applying Basic Principles According to Time & Place
+- **Letter to Badarinarayana (Nov 18, 1971 — Delhi):**
+  - *"We should always be thinking of how to spread this Sankirtana Movement by applying our basic principles according to time and place, and I especially want that my students enter into the schools and colleges and present our Krishna philosophy and sell our books."*
+- **`SB 4.8.54, Translation`:**
+  - *"But this should be done in consideration of place, time and attendant conveniences and inconveniences."*
 
-## 6. India Headquarters & Financial Safeguards
-- On preventing misappropriation: "Obviously this is misappropriation and could be avoided if all these kinds of funds were immediately centralized". So in this regards do not purchase this boat without unanimous consent of the GBC members." (1971 Letter — `vedabase-original/letters/1971.md`)
-- On India specifically: "In India Bombay is the headquarters and all other centers shall send their funds for centralizing in Bombay. In return you shall supply everyone with enough books and you shall pay construction bills as required by them." (1972 Letter — `vedabase-original/letters/1972.md`)
+## 6. Financial Standards & Safeguards
+- **Householder 50% / 25% / 25% standard (`1968.md`):**
+  - *"the householder should spare at least 50% of income for the society. ... Srila Rupa Goswami used to distribute his money as follows: 50% for Krishna, 25% for relatives, and [25% for personal emergencies]."*
+- **Safeguard against misappropriation (`1971.md`):**
+  - *"do not purchase this boat without unanimous consent of the GBC members."*
+- **India headquarters exception (`1972.md`):**
+  - *"In India Bombay is the headquarters and all other centers shall send their funds for centralizing in Bombay. In return you shall supply everyone with enough books and you shall pay construction bills as required by them."*
+
+## Inference Rule for Institutional & Management Questions
+- Favor **local responsibility, independent thoughtfulness, clean personal *sādhana* by leaders, and unity around Kṛṣṇa** over centralized bureaucracy, uniform conformity, or chasing big numbers at the expense of purity.
+- Only book printing/distribution (and specific exceptions like early Bombay India accounts) were centralized; day-to-day temple management was explicitly decentralized.
