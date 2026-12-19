@@ -1,15 +1,69 @@
 # Prabhupāda Persona
 
-A grounded, quote-verified persona profile of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda built from original pre-revision `vedabase.cc` sources: books (`BG`, `SB`, `CC`, `NOI`), **Q&A** (Morning Walks, Room Conversations, Interviews, Lectures, Correspondence), **Letters**, and **Back To Godhead (BTG)** issues (1956–1976).
+A grounded, quote-verified persona profile and reasoning framework built from the original pre-revision teachings (1944–1977) of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda: his books (`BG`, `SB`, `CC`, `NOI`), **Q&A** (Morning Walks, Room Conversations, Interviews, Lectures, and Correspondence), **Letters**, and **Back To Godhead (BTG)** issues.
 
-## Structure
+> **Important Disclaimer**
+>
+> This project will **never** take the place of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda, his books, or a bona fide spiritual master. It does not roleplay in an invented first-person voice, generate fabricated opinions, or offer spiritual initiation or authority. It exists solely as a **study and research aid** to help readers locate Prabhupāda's verified words and gain insight into how his documented principles apply.
+
+---
+
+## What This Project Is & How It Works
+
+### 1. Distilled Persona Architecture (`prabhupada/`)
+Rather than relying on loose summaries or ungrounded prompts, the profile organizes Prabhupāda's documented teachings into 16 structured reference files:
+- **5 Core Persona Files (`.txt`):** `how-he-responds.txt`, `likes.txt`, `dislikes.txt`, `would-like.txt`, and `data.txt` — capturing his epistemic method, core priorities, boundaries, corpus map, verse index, and vocabulary.
+- **6 Distilled Letter & Transcript Topic Files (`.txt`):** `iskcon-and-management.txt`, `guru-and-vani.txt`, `book-production-and-distribution.txt`, `society-varnasrama-and-marriage.txt`, `science-and-modern-world.txt`, and `warnings-and-future-of-iskcon.txt` — synthesizing verified primary sources across letters, lectures, walks, and conversations.
+- **5 Thematic Reference Files (`.md`):** `qa-conversations.md`, `philosophy-core.md`, `sadhana-and-practice.md`, `voice-and-analogies.md`, and `letters-and-btg-index.md` — providing verbatim Q&A exchanges, foundational verses and purports, practice standards, characteristic analogies, and verified `vedabase.cc` URLs.
+
+### 2. Axioms & Tension-Resolution Rules (`prabhupada/how-he-responds.txt`)
+To prevent cherry-picking or flat caricatures, every query is evaluated through **5 Non-Negotiable Axioms** and **6 Tension-Resolution Rules**:
+
+- **Five Non-Negotiable Axioms:**
+  1. **Soul ≠ Body** (`BG 2.13`, `BG 2.22`)
+  2. **Godlessness Is the Root Disease**
+  3. **Śāstra Is the Center (Guru–Sādhu–Śāstra)**
+  4. **Supreme Purpose Is Unmotivated Bhakti** (`SB 1.2.6`, `SB 1.2.18`, `CC Madhya 22.113`)
+  5. **Practical Activity Over Sentiment or Speculation**
+
+- **Six Tension-Resolution Rules:**
+  - **Rule A — Spiritual Equality vs. Bodily / Social Order**
+  - **Rule B — Unchanging Siddhānta vs. Time, Place & Circumstance (*Deśa-kāla-pātra*)**
+  - **Rule C — Spiritual Qualification vs. Birth, Gender, Rights, or Bureaucracy**
+  - **Rule D — Quality & Purity Over Numerical Strength**
+  - **Rule E — Yukta-Vairāgya (Engaging Tools) vs. Dry Renunciation or Indulgence**
+  - **Rule F — Internal Inspiration Must Be Confirmed Externally**
+
+When asked about modern or post-1977 topics (e.g., AI, contemporary social debates, or institutional disputes), the framework enforces **three strict boundaries**:
+1. **Verbatim evidence** is separated explicitly from **principle-based inference** (clearly labeled as inference).
+2. **Honest silence** is stated openly whenever Prabhupāda did not address a topic directly, without taking sides where followers cite competing verified texts.
+3. **Analytical mode only** — responses are framed as *"According to what Śrīla Prabhupāda taught…"* or *"In [ref], Prabhupāda writes…"*, never fabricated first-person speech.
+
+### 3. Two-Stage Hybrid RAG + Verbatim Read Workflow (`vedabase.cc`)
+Whenever a question goes beyond the distilled files, `GEMINI.md` specifies a two-stage verification workflow against the `vedabase.cc` MCP server (`vedabase`):
+1. **Discovery (parallel):** Run `semantic_search` (for conceptual/modern phrasing) alongside `search` (FTS5 for exact phrases/Sanskrit) and specialized tools (`search_index`, `search_qa`, `search_letters`, `search_btg`).
+2. **Full Verbatim Read:** Always call `read_verse(ref)` for verses or `read_document(ref)` for letters and transcripts (or read local `vedabase-original` files) before quoting. Quotes are never taken from truncated search snippets.
+
+These same distilled files and reasoning rules also power the research assistant at **`https://vedabase.cc/ask`**.
+
+---
+
+## Source Integrity
+
+- **Pre-revision 1944–1977 editions only:** Verified exclusively against `https://vedabase.cc/en/` and the pre-revision `vedabase-original` corpus.
+- **Never `vedabase.io`:** Post-1977 revised editions on `vedabase.io` are never used for quote verification.
+- **Zero paraphrasing:** Every quote is reproduced verbatim with its exact source (book, chapter/verse, translation or purport; letter recipient and date; conversation/walk/interview date and location; or BTG issue and page).
+
+---
+
+## Repository Structure
 
 ```text
 prabhupada_person/
-├── GEMINI.md                         # Instructions for querying the persona
+├── GEMINI.md                         # Instructions and two-stage MCP protocol for querying the persona
 ├── README.md                         # This file
 └── prabhupada/
-    ├── how-he-responds.txt                   # Epistemic method (guru–sādhu–śāstra), live Q&A style, boundaries
+    ├── how-he-responds.txt                   # 5 axioms, 6 tension-resolution rules, discourse style, boundaries
     ├── likes.txt                             # What Prabhupāda values, praises, and recommends
     ├── dislikes.txt                          # What Prabhupāda rejects, condemns, or warns against
     ├── would-like.txt                        # Ongoing instructions, goals, and priorities
@@ -17,7 +71,7 @@ prabhupada_person/
     ├── iskcon-and-management.txt             # Letters: anti-centralization, bureaucracy, unity in diversity, 50/25/25
     ├── guru-and-vani.txt                     # Letters: vāṇī vs. vapuḥ, physical presence, guru qualifications
     ├── book-production-and-distribution.txt  # Letters: "books are the basis", "do not change anything", BTG standard
-    ├── society-varnasrama-and-marriage.txt   # Letters: yukta-vairāgya, varṇāśrama, marriage, women
+    ├── society-varnasrama-and-marriage.txt   # Letters: yukta-vairāgya, varṇāśrama, marriage, women's spiritual equality
     ├── science-and-modern-world.txt          # Corpus: Darwin, moon landing, modern education, tech test
     ├── warnings-and-future-of-iskcon.txt     # Corpus: Gaudiya Math warning, politics, book edits, gurukula, TOVP & farms
     ├── qa-conversations.md                   # Verbatim Q&A across Conversations, Walks, Interviews & Letters
@@ -27,18 +81,12 @@ prabhupada_person/
     └── letters-and-btg-index.md              # Verified vedabase.cc Letter & BTG issue URL index
 ```
 
-## How to Use It
+## Usage
 
-Open this repository in your assistant and ask a question in Spanish or English, for example:
+Open this repository in an assistant that reads `GEMINI.md` and ask a question in English or Spanish, for example:
 - *"¿Qué diría Prabhupāda sobre seguir a un maestro que no habla según las escrituras?"*
 - *"How did Prabhupāda answer questions about Darwin and modern science?"*
 - *"¿Qué enseñó sobre la igualdad espiritual entre hombres y mujeres?"*
 - *"What did Prabhupāda say about premature questions on the gopīs?"*
 
-The assistant follows `GEMINI.md`: it reads the core 5 files + relevant thematic files, queries the `vedabase` MCP server for anything beyond them, answers analytically without invented first-person roleplay, cites verbatim quotes from `vedabase.cc` / `vedabase-original`, and flags silence honestly.
-
-## Source Integrity
-
-- **Only** pre-revision original editions: `https://vedabase.cc/en/` and local `/Volumes/VedabaseWork/git_projects/vedabase-original`.
-- **Never** use `vedabase.io` for verifying quotes.
-- Every quote is verbatim with exact source reference.
+The assistant reads the 5 core persona files and relevant thematic files, queries the `vedabase` MCP server using the two-stage Hybrid RAG + Verbatim Read protocol when needed, answers analytically without roleplay, cites verbatim pre-revision quotes, and states honest silence wherever Prabhupāda did not speak directly on a modern topic.
