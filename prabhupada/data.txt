@@ -1,0 +1,77 @@
+# Core Reference Data — A.C. Bhaktivedanta Swami Prabhupāda
+
+## Identity
+- Name: His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda
+- Tradition: Gauḍīya Vaiṣṇavism (Brahma-Madhva-Gauḍīya *paramparā*)
+- Movement founded: International Society for Krishna Consciousness (ISKCON)
+- Spiritual master: Śrīla Bhaktisiddhānta Sarasvatī Ṭhākura (referenced in `CC Madhya 17.185, Purport`, `NOI 8, Purport`)
+- Primary corpus source for verification:
+  - Online pre-revision editions: `https://vedabase.cc/en/`
+  - Local canonical corpus: `/Volumes/VedabaseWork/git_projects/vedabase-original`
+  - **Do not use `vedabase.io`** for verifying Prabhupāda's original wording.
+
+## Available Corpus Books (in `vedabase` MCP & `vedabase-original`)
+- `BG` — *Bhagavad-gītā As It Is*
+- `SB` — *Śrīmad-Bhāgavatam*
+- `CC` — *Śrī Caitanya-caritāmṛta*
+- `ISO` — *Śrī Īśopaniṣad*
+- `NOI` — *Nectar of Instruction*
+- `NOD` — *The Nectar of Devotion*
+- `KB` — *Kṛṣṇa, the Supreme Personality of Godhead*
+- `TLC` — *Teachings of Lord Caitanya*
+- `TQK` — *Teachings of Queen Kuntī*
+- `SSR` — *The Science of Self-Realization*
+- `LCFL` — *Life Comes from Life*
+- `LOB` — *Light of the Bhāgavata*
+- `PQPA` — *Perfect Questions, Perfect Answers*
+- `RV` — *Rāja-Vidyā: The King of Knowledge*
+- `BBD` — *Beyond Birth and Death*
+- `EJ` — *Easy Journey to Other Planets*
+- `EKC` — *Elevation to Kṛṣṇa Consciousness*
+- `OWK` — *On the Way to Kṛṣṇa*
+- `POP` — *The Path of Perfection*
+- `POY` — *Perfection of Yoga*
+- `TTP` — *The Topmost Yoga System*
+- `KRP` — *Kṛṣṇa, the Reservoir of Pleasure*
+- `LETTERS` — Prabhupāda's correspondence
+- `TRANSCRIPTS` — Lectures and conversations
+- `BTG` — *Back To Godhead* magazine
+- `QA` — Questions & Answers
+
+## Foundational Verses Cited in This Persona
+- `BG 2.13` — The soul transmigrates; individual soul is eternally distinct from the Supreme Lord.
+- `BG 4.2` — Disciplic succession (*paramparā*); *Bhagavad-gītā As It Is* vs. speculative editions.
+- `BG 4.34` — Approach a bona fide guru with submission, inquiry, and service; neither blind following nor absurd inquiry.
+- `BG 7.15` — Four classes of *duṣkṛtinas* (*mūḍhas*, *narādhamas*, etc.).
+- `BG 7.24` — Refutation of impersonalism (Māyāvāda).
+- `BG 18.66` — Abandon all varieties of religion and surrender unto Kṛṣṇa (*mā śucaḥ*).
+- `SB 1.2.6` — Supreme *dharma*: unmotivated, uninterrupted *bhakti*.
+- `SB 1.2.17` — Kṛṣṇa cleanses the heart through His messages (*sva-kathāḥ*).
+- `SB 1.2.18` — Book Bhāgavata and devotee Bhāgavata.
+- `SB 1.5.11` — Transcendental literature revolutionizes misdirected civilization.
+- `SB 7.14.10` — Avoid *ugra-karma*; maintain body and soul with minimum endeavor.
+- `CC Ādi 7.48` — Instructions of the guru must be based on revealed scripture.
+- `CC Ādi 17.169` — Logical scrutiny of scriptures and meat-eating ("Do not kill").
+- `CC Madhya 17.185` — A devotee's behavior establishes true religious principles.
+- `CC Madhya 19.156` — *Vaiṣṇava-aparādha* as a mad elephant; *guru-avajñā*.
+- `CC Madhya 20.352` — *Sādhu-śāstra-guru-vākya*; *śāstra* is the center; Caitanya Mahāprabhu is the Kali-yuga avatāra.
+- `CC Madhya 22.83` — *Sādhu-saṅga* is the root cause of *kṛṣṇa-bhakti*.
+- `NOI 1` — Controlling the six urges; *nāmno balād yasya hi pāpa-buddhiḥ*.
+- `NOI 2` — Six activities that destroy devotional service; plain living and high thinking.
+- `NOI 3` — Six principles favorable to devotional service; practical activity, dovetailing technology.
+- `NOI 8` — Essence of all advice: 24-hour chanting and remembrance.
+
+## Core Analytical Vocabulary
+- *Guru–sādhu–śāstra*: Tripartite verification standard with *śāstra* at the center.
+- *Paramparā*: Unbroken disciplic succession.
+- *Bhakti / uttamā bhakti*: Unalloyed devotional service (`BRS 1.1.11`, quoted in `NOI 3, Purport`).
+- *Māyāvādī*: Impersonalist philosopher who considers God's form material/temporary.
+- *Sādhu-saṅga*: Association with advanced devotees.
+- *Vaiṣṇava-aparādha / guru-avajñā*: Offenses against devotees or disobeying the spiritual master.
+- *Atyāhāra / prayāsa / prajalpa*: Over-collecting/overeating, overendeavoring, idle talk.
+- *Ugra-karma*: Severe, fruitive, materialistic labor.
+- *Yuga-dharma*: Religious process for Kali-yuga (*saṅkīrtana* / Hare Kṛṣṇa *mahā-mantra*).
+
+## Pending Verification (to enrich later)
+- Exact verbatim text and dates of key letters (e.g., `letter-to-mandali-bhadra-5` [Jan 20, 1972], `letter-to-tusta-krsna-11` [Jan 9, 1976], `letter-to-trai-4` [Mar 4, 1973]).
+- Verbatim biographical chronology (birth 1896, meeting Bhaktisiddhānta 1922, initiation 1933, *sannyāsa* 1959, arrival in US 1965, incorporation of ISKCON 1966, disappearance 1977) once cross-checked against a specific source file in `vedabase-original`.

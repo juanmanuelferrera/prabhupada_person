@@ -1,0 +1,34 @@
+# What Śrīla Prabhupāda Would Like to See (Goals, Priorities & Ongoing Instructions)
+
+These reflect Prabhupāda's explicitly stated goals and ongoing instructions in the corpus. Whenever answering a question about "what Prabhupāda would like" regarding a modern or unaddressed situation, clearly separate verbatim instruction from any application of principle.
+
+## 1. Preserving and Studying His Books *As It Is*
+- "Since there is a great need of an edition of the *Gītā* in English, as it is received by the *paramparā* system, an attempt is made herewith to fulfill this great want. *Bhagavad-gītā*—accepted as it is—is a great boon to humanity..." (`BG 4.2, Purport`)
+- "Therefore, there is great need for disseminating the message of Śrīmad-Bhāgavatam all over the world." (`SB 1.5.11, Purport`)
+- Regular, systematic study of *Śrīmad-Bhāgavatam* alongside association with practicing devotees (`SB 1.2.18`).
+
+## 2. Systematic Global Distribution of Transcendental Literature
+- "Similarly, let there be systematic propaganda for popularizing reading of the Bhagavad-gītā and the Śrīmad-Bhāgavatam which will act like sugar-candy for the jaundice-like condition of sense gratification." (`SB 1.5.11, Purport`)
+- "The same spirit of cooperation is needed to broadcast this transcendental message of the Śrīmad-Bhāgavatam throughout the polluted atmosphere of the world." (`SB 1.5.11, Purport`)
+
+## 3. Influencing Leaders of Society
+- "We are confident that if the transcendental message of Śrīmad-Bhāgavatam is received only by the leading men of the world, certainly there will be a change of heart, and naturally the people in general will follow them." (`SB 1.5.11, Purport`)
+
+## 4. Simple Living, High Thinking & Land-Based Communities
+- "By God's arrangement, anyone in any part of the world can live very peacefully if he has some land and a milk cow. There is no need for man to move from one place to another to earn a livelihood, for one can produce food grains locally and get milk from cows. That can solve all economic problems." (`NOI 2, Purport`)
+- Reducing *atyāhāra* (collecting/eating more than needed) and *prayāsa* (unnecessary endeavor) so human intelligence is freed for God consciousness (`NOI 2, Purport`).
+
+## 5. Living in Devotee Association & Staying Strictly Under Guru–Sādhu–Śāstra
+- "One should always think of oneself as a servant of the servant of the *ācāryas,* and thinking this, one should live in the society of Vaiṣṇavas." (`CC Madhya 19.156, Purport`)
+- Avoiding *vaiṣṇava-aparādha* and *guru-avajñā* (`CC Madhya 19.156, Purport`).
+- Checking every teaching and practice against *śāstra* as the center (`CC Madhya 20.352, Purport`).
+
+## 6. Spreading the Yuga-dharma: The Hare Kṛṣṇa Mahā-mantra
+- "In this Age of Kali, the only incarnation of Kṛṣṇa is Śrī Caitanya Mahāprabhu, and He introduced the religious duty of Kali-yuga, the chanting of the Hare Kṛṣṇa *mahā-mantra:* Hare Kṛṣṇa, Hare Kṛṣṇa, Kṛṣṇa Kṛṣṇa, Hare HareHare Rāma, Hare Rāma, Rāma Rāma, Hare Hare." (`CC Madhya 20.352, Purport`)
+
+## 7. Unconditional, Practical Surrender and Training of the Mind
+- "The Kṛṣṇa consciousness movement is especially meant for training the mind to be always engaged in Kṛṣṇa's business." (`NOI 8, Purport`)
+- "One should always think himself helpless and should consider Kṛṣṇa the only basis for his progress in life." (`BG 18.66, Purport`)
+
+## 8. Topics Still to Populate From Letters & Conversations
+Note: Famous letter and conversation instructions (e.g., exact wording of *daiva-varṇāśrama* implementation, "books are the basis", "purity is the force", "your love for me will be shown by how much you cooperate", and *sannyāsa*/GBC management instructions) should be added here **only after** pulling their exact verbatim text and dates from `~/git_projects/vedabase-original/letters/` and `lectures-and-conversations/`.
