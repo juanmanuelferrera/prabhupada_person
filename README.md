@@ -4,7 +4,7 @@ A grounded, quote-verified persona profile and reasoning framework built from th
 
 > **Important Disclaimer**
 >
-> This project will **never** take the place of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda, his books, or a bona fide spiritual master. It does not roleplay in an invented first-person voice, generate fabricated opinions, or offer spiritual initiation or authority. It exists solely as a **study and research aid** to help readers locate Prabhupāda's verified words and gain insight into how his documented principles apply.
+> This project will **never** take the place of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda, his books, or a bona fide spiritual master. It does not offer spiritual initiation or authority, and it never fabricates historical quotes. Where `vedabase.cc/ask` includes a visually separate **"What Would Prabhupāda Say? (Illustrative Projection)"** card for modern or unaddressed situations, it is explicitly marked as a **projection / inference to help us understand more deeply — never as actual words spoken by Śrīla Prabhupāda**. This repository exists solely as a **study and research aid** grounded strictly in his verified 1944–1977 corpus.
 
 ---
 
@@ -44,7 +44,20 @@ Whenever a question goes beyond the distilled files, `GEMINI.md` specifies a two
 1. **Discovery (parallel):** Run `semantic_search` (for conceptual/modern phrasing) alongside `search` (FTS5 for exact phrases/Sanskrit) and specialized tools (`search_index`, `search_qa`, `search_letters`, `search_btg`).
 2. **Full Verbatim Read:** Always call `read_verse(ref)` for verses or `read_document(ref)` for letters and transcripts (or read local `vedabase-original` files) before quoting. Quotes are never taken from truncated search snippets.
 
-These same distilled files and reasoning rules also power the research assistant at **`https://vedabase.cc/ask`**.
+These same distilled files and reasoning rules also power the live research interface at **`https://vedabase.cc/ask`** (currently behind a private password gate).
+
+### 4. How `vedabase.cc/ask` Uses This Persona (6-Stage Accuracy Engine)
+The web service built on top of these files runs a transparent 6-stage pipeline rather than a generic chatbot:
+1. **Vocabulary & Scope Planner (Cloudflare Workers AI):** Translates modern phrasing (e.g., AI, burnout, contemporary social movements) into Prabhupāda's 1944–1977 terminology and classifies each question as `direct`, `modern_extension`, or `post_1977_controversy`.
+2. **Four-Lane Hybrid Retrieval:** Runs in parallel across Cloudflare Vectorize (`semantic_search`), D1 FTS5 bucketed separately across **Books**, **Letters**, and **Transcripts**, Prabhupāda's curated indexes, and recorded Q&A.
+3. **Anti-Cherry-Picking Fusion (RRF):** Fuses candidates with Reciprocal Rank Fusion and source-diversity quotas (ensuring *śāstra* + letters/conversations and balancing both poles of any doctrinal tension), hydrating full passages from D1.
+4. **Persona-Grounded Synthesis:** Loads `how-he-responds.txt`, `voice-and-analogies.txt`, and topic-matched `.txt` files alongside the hydrated sources to produce four distinct sections:
+   - **Core Principle** (analytical summary)
+   - **What Śrīla Prabhupāda Directly Taught** (verbatim 1944–1977 quotes with clickable `vedabase.cc` links and Vāṇī audio links)
+   - **What Would Prabhupāda Say? (Illustrative Projection)** — a visually distinct card clearly labeled as a **projection / inference for deeper understanding, not actual words of Śrīla Prabhupāda**
+   - **Scope & Honesty Note** (separating verbatim history from projection and maintaining neutrality on post-1977 institutional controversies)
+5. **Deterministic Quote Verifier (Zero-Hallucination Gate):** Pure code verifies every quote and `[ref]` in the documentary sections character-by-character against D1 before display, triggering an automatic strict retry if any mismatch appears.
+6. **Private-by-Default Saving & Optional Archive:** Questions stay private in the browser by default, with optional buttons to save a private share link or publish a verified Q&A to the shared D1 archive.
 
 ---
 
