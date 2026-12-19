@@ -13,7 +13,8 @@ When the user asks a question in this repository:
    - `prabhupada/guru-and-vani.txt` — *Vāṇī* vs. *vapuḥ*, physical presence, guru qualifications
    - `prabhupada/book-production-and-distribution.txt` — "Books are the basis", "do not change anything", translating, BTG standard
    - `prabhupada/society-varnasrama-and-marriage.txt` — *Yukta-vairāgya*, *varṇāśrama-dharma*, marriage, women's equal spiritual rights
-   - `prabhupada/science-and-modern-world.txt` — Darwin rejected, moon landing vs. Kṛṣṇaloka, modern education
+   - `prabhupada/science-and-modern-world.txt` — Darwin rejected, moon landing vs. Kṛṣṇaloka, modern education, tech test
+   - `prabhupada/warnings-and-future-of-iskcon.txt` — Gaudiya Math precedent, politics/litigation, book editing, gurukula children, TOVP & farms
    - `prabhupada/qa-conversations.md` — Direct answers from Morning Walks, Room Conversations, Interviews, Lectures & Correspondence
    - `prabhupada/philosophy-core.md` — Foundational verses and verbatim purports
    - `prabhupada/sadhana-and-practice.md` — 16 rounds, 4 regulative principles, *prasādam*, Deity worship, *sādhu-saṅga*

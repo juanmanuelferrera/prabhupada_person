@@ -1,21 +1,39 @@
-# Science, Moon Landing & Modern World — Distilled From Actual Letters
+# Science, Modern Education & Contemporary World — Distilled From Actual Corpus
 
-All excerpts below are verbatim from `/Volumes/VedabaseWork/git_projects/vedabase-original/letters/` (original pre-revision editions).
+All quoted excerpts below are verbatim from `/Volumes/VedabaseWork/git_projects/vedabase-original/` (letters & transcripts) and `vedabase.cc`.
 
-## 1. Darwin's Theory Rejected (Letter to Hayagriva, Mar 9, 1970 — Los Angeles)
-- "vegetables, trees; thereafter insects, reptiles, flies, birds, then beasts, and then human kind. This is the gradual process of evolution of species of life. But we do not accept Darwin's theory. According to Darwin's theory, homo sapiens came later on, but we see that the most intelligent personality, Brahma, is born first. So according to Vedic knowledge, Darwin or similar mental speculators are rejected so far the fact is concerned."
-- Complementary lecture Q&A: "No, that is a wrong theory. Therefore we say. That is a wrong theory. Darwin is studying this body. He does not know. He has no information of the soul."
+## 1. Darwinian Evolution & Materialistic Biology Rejected
+- **Letter to Hayagriva (Mar 9, 1970 — Los Angeles):**
+  - *"vegetables, trees; thereafter insects, reptiles, flies, birds, then beasts, and then human kind. This is the gradual process of evolution of species of life. But we do not accept Darwin's theory. According to Darwin's theory, homo sapiens came later on, but we see that the most intelligent personality, Brahma, is born first. So according to Vedic knowledge, Darwin or similar mental speculators are rejected so far the fact is concerned."*
+- **General Lecture (Q&A):**
+  - *"No, that is a wrong theory. Therefore we say. That is a wrong theory. Darwin is studying this body. He does not know. He has no information of the soul."*
+- **Morning Walk (Feb 19, 1976 — Māyāpur, `760219mwmay.md`):**
+  - *"No, no. You, you are scientist, but you are a greater rascal. You cannot explain."*
 
-## 2. The Moon Landing vs. Kṛṣṇaloka (Letters 1968–1969)
-- "So the earth planet and the moon planet are both on the same layer but the earth is middle planet and the moon is heavenly planet." (Letter to Rupanuga, Dec 20, 1968 — Los Angeles)
-- "Actually, the modern astronauts are trying to reach the moon planet, and even if they reach there they cannot live there; and even if they live there, that is also not permanent. But our ambition is far, far greater, nobler and more sublime than these astronauts because we are trying to reach the Supreme Planet, Krishna Loka, and live there eternally in association with Krishna." (Letter to Brahmananda, July 24, 1969 — Los Angeles)
-- "In these days the propagation for landing on the moon planet is very encouraging to the common man, but so far as a Krishna Conscious person is concerned, he is not at all interested in any of the material planets. His target is to be transferred to the topmost spiritual planet, namely Krishna Loka." (Letter to Kulasekhara, Digvijaya, Tirthapada, July 31, 1969 — Los Angeles)
+## 2. Space Exploration / Moon Landing vs. Kṛṣṇaloka
+- **Letter to Rupanuga (Dec 20, 1968 — Los Angeles):**
+  - *"So the earth planet and the moon planet are both on the same layer but the earth is middle planet and the moon is heavenly planet."*
+- **Letter to Brahmananda (July 24, 1969 — Los Angeles):**
+  - *"Actually, the modern astronauts are trying to reach the moon planet, and even if they reach there they cannot live there; and even if they live there, that is also not permanent. But our ambition is far, far greater, nobler and more sublime than these astronauts because we are trying to reach the Supreme Planet, Krishna Loka, and live there eternally in association with Krishna."*
+- **Letter to Kulasekhara, Digvijaya, Tirthapada (July 31, 1969 — Los Angeles):**
+  - *"so far as a Krishna Conscious person is concerned, he is not at all interested in any of the material planets. His target is to be transferred to the topmost spiritual planet, namely Krishna Loka."*
 
-## 3. Not Sentimentalists — Scientific & Authorized
-- "people will know that we are not sentimentalists. Our background is solid, scientific and authorized." (Letter to Brahmananda, July 24, 1969 — Los Angeles)
+## 3. Modern Education & "Educated Unemployment"
+- **`BG 9.2, Purport`:**
+  - *"There are so many departments of knowledge all over the world and many huge universities, but there is, unfortunately, no university or educational institution where the science of the spirit soul is instructed."*
+- **Room Conversation about Gurukula (Nov 5, 1976 — Vṛndāvana, `761105r1vrn.md`):**
+  - *"The modern education means... Just see what is the disastrous condition. For 531 posts, three lakhs people have applied. How the unemployment... That means educated unemployment."*
 
-## 4. Modern Education Misses the Soul (`BG 9.2, Purport`)
-- "There are so many departments of knowledge all over the world and many huge universities, but there is, unfortunately, no university or educational institution where the science of the spirit soul is instructed." (`BG 9.2, Purport`)
+## 4. Solid, Scientific & Non-Sectarian — Not Sentimentalism
+- **Letter to Brahmananda (July 24, 1969 — Los Angeles):**
+  - *"people will know that we are not sentimentalists. Our background is solid, scientific and authorized."*
+- **Letter to Rupanuga (July 3, 1968 — Montreal):**
+  - *"We do not advocate any sectarian religion. We are concerned to invoke our dormant love for God. Any method that helps us in reaching such platform is welcome, but we find practically that by chanting Hare Krishna, many students have come [to this stage]."*
+- **Conversation with Governor (Apr 20, 1975 — Vṛndāvana, `750420r1vrn.md`):**
+  - *"Never mind if you are Christian or if you are a Muslim or a Hindu, that what is your duty, what is said in your scripture, you must be doing it. Not that 'Because it is secular, I can do whatever I like.'"*
 
-## 5. Sectarian Religion vs. Universal Love of God (Letter to Rupanuga, July 3, 1968 — Montreal)
-- "We do not advocate any sectarian religion. We are concerned to invoke our dormant love for God. Any method that helps us in reaching such platform is welcome, but we find practically that by chanting Hare Krishna, many students have come [to this stage]."
+## Inference Rule for Modern Science, Technology & Secularism Questions
+- **Two-part test for modern technology (AI, internet, biotech, space):**
+  1. **Metaphysical claim:** Reject any reductionist claim that life/consciousness comes from matter or chemicals, or that technology solves birth, old age, disease, and death.
+  2. **Practical utility (*yukta-vairāgya*):** Accept and engage neutral tools (printing presses, dictaphones, digital media, translations) when used under *guru–sādhu–śāstra* to broadcast Kṛṣṇa consciousness.
+- Reject "secularism" used as an excuse for godlessness (`750420r1vrn.md`), while welcoming sincere people of any religious background who follow God's laws (`1968 Rupanuga`, `1969 Swami Bhaktivedanta`).

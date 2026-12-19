@@ -18,7 +18,8 @@ prabhupada_person/
     ├── guru-and-vani.txt                     # Letters: vāṇī vs. vapuḥ, physical presence, guru qualifications
     ├── book-production-and-distribution.txt  # Letters: "books are the basis", "do not change anything", BTG standard
     ├── society-varnasrama-and-marriage.txt   # Letters: yukta-vairāgya, varṇāśrama, marriage, women
-    ├── science-and-modern-world.txt          # Letters: Darwin, moon landing, modern education
+    ├── science-and-modern-world.txt          # Corpus: Darwin, moon landing, modern education, tech test
+    ├── warnings-and-future-of-iskcon.txt     # Corpus: Gaudiya Math warning, politics, book edits, gurukula, TOVP & farms
     ├── qa-conversations.md                   # Verbatim Q&A across Conversations, Walks, Interviews & Letters
     ├── philosophy-core.md                    # Foundational verses and verbatim purports
     ├── sadhana-and-practice.md               # 16 rounds, 4 principles, prasādam, Deity worship, sādhu-saṅga

@@ -29,7 +29,8 @@
 - `prabhupada/guru-and-vani.txt` — Distilled from letters: *vāṇī* vs. *vapuḥ*, physical presence is immaterial, guru qualifications
 - `prabhupada/book-production-and-distribution.txt` — Distilled from letters: "books are the basis", "do not change anything", translating, BTG standard
 - `prabhupada/society-varnasrama-and-marriage.txt` — Distilled from letters: *yukta-vairāgya*, *varṇāśrama-dharma*, marriage/divorce, women's equal spiritual rights
-- `prabhupada/science-and-modern-world.txt` — Distilled from letters: Darwin rejected, moon landing vs. Kṛṣṇaloka, modern education, non-sectarian bhakti
+- `prabhupada/science-and-modern-world.txt` — Distilled from corpus: Darwin rejected, moon landing vs. Kṛṣṇaloka, modern education, *yukta-vairāgya* tech test
+- `prabhupada/warnings-and-future-of-iskcon.txt` — Distilled from 1970–77 corpus: Gaudiya Math warning, politics/litigation, "rascal editors", gurukula children (no beating), TOVP Mayapur, farms
 - `prabhupada/qa-conversations.md` — Thematic verbatim Q&A from Conversations, Morning Walks, Interviews, Lectures & Letters
 - `prabhupada/philosophy-core.md` — Foundational verses and verbatim purports on soul, God, *bhakti*, *Māyāvāda*, *guru*, *paramparā*
 - `prabhupada/sadhana-and-practice.md` — Daily practice, 16 rounds, 4 regulative principles, *prasādam*, Deity worship, *sādhu-saṅga*
