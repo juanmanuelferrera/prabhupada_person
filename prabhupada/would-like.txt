@@ -1,34 +1,50 @@
 # What Śrīla Prabhupāda Would Like to See (Goals, Priorities & Ongoing Instructions)
 
-These reflect Prabhupāda's explicitly stated goals and ongoing instructions in the corpus. Whenever answering a question about "what Prabhupāda would like" regarding a modern or unaddressed situation, clearly separate verbatim instruction from any application of principle.
+Grounded in Prabhupāda's explicitly stated goals and instructions across books, letters, conversations, Q&A, and BTG. When answering about a modern or unaddressed situation, always separate verbatim instruction from application of principle.
 
-## 1. Preserving and Studying His Books *As It Is*
-- "Since there is a great need of an edition of the *Gītā* in English, as it is received by the *paramparā* system, an attempt is made herewith to fulfill this great want. *Bhagavad-gītā*—accepted as it is—is a great boon to humanity..." (`BG 4.2, Purport`)
+## 1. Preserving, Studying & Distributing His Books *As It Is*
+- "*Bhagavad-gītā*—accepted as it is—is a great boon to humanity..." (`BG 4.2, Purport`)
+- *"The instruction given in my books is supposed to be personal instruction."* (1973 Correspondence — Q&A)
 - "Therefore, there is great need for disseminating the message of Śrīmad-Bhāgavatam all over the world." (`SB 1.5.11, Purport`)
-- Regular, systematic study of *Śrīmad-Bhāgavatam* alongside association with practicing devotees (`SB 1.2.18`).
-
-## 2. Systematic Global Distribution of Transcendental Literature
 - "Similarly, let there be systematic propaganda for popularizing reading of the Bhagavad-gītā and the Śrīmad-Bhāgavatam which will act like sugar-candy for the jaundice-like condition of sense gratification." (`SB 1.5.11, Purport`)
-- "The same spirit of cooperation is needed to broadcast this transcendental message of the Śrīmad-Bhāgavatam throughout the polluted atmosphere of the world." (`SB 1.5.11, Purport`)
+- Progressive curriculum: *"Bhagavad-gītā is the preliminary study of Śrīmad-Bhāgavatam... If one can understand Bhagavad-gītā then he becomes a bona fide student of Śrīmad-Bhāgavatam."* (1975 Conversations — Q&A)
 
-## 3. Influencing Leaders of Society
+## 2. Cooperation to Broadcast the Message Worldwide
+- "The same spirit of cooperation is needed to broadcast this transcendental message of the Śrīmad-Bhāgavatam throughout the polluted atmosphere of the world." (`SB 1.5.11, Purport`)
+- Key cooperation letters indexed for exact verbatim retrieval (see `prabhupada/letters-and-btg-index.md`): e.g. `letter-to-karandhara-13` (Jan 1, 1971), `letter-to-hayagriva-10` (Jan 15, 1968), `letter-to-gargamuni-25` (Jan 11, 1969).
+
+## 3. Influencing the Leaders of Society
 - "We are confident that if the transcendental message of Śrīmad-Bhāgavatam is received only by the leading men of the world, certainly there will be a change of heart, and naturally the people in general will follow them." (`SB 1.5.11, Purport`)
 
-## 4. Simple Living, High Thinking & Land-Based Communities
+## 4. Establishing *Daiva-varṇāśrama* & *Varṇāśrama* Colleges
+- *"Vaiṣṇava is not so easy. The varṇāśrama-dharma should be established to become a Vaiṣṇava. It is not so easy to become Vaiṣṇava."* (Room Conversation 'Varnasrama System Must Be Introduced', Feb 14, 1977 — Q&A)
+- *"No, no, no. I don't want [some to be śūdra]. I want everyone to become Vaiṣṇava. But because he's a śūdra, it is not possible to bring him immediately to the platform of brāhmaṇa, or Vaiṣṇava. Therefore falling down. Therefore system must be. But even if he remains a śūdra, he's a Vaiṣṇava."* (1977 Conversations — Q&A)
+- *"Gurukula is only for the small children. Preliminary, primary. And when the children are grown up, they should be sent to the varṇāśrama school or college for further developed training."* (Morning Walk 'Varnasrama College', March 14, 1974, Vrndavana — Q&A)
+- *"But our, our position is that we are above varṇāśrama. But for management or ideal society, we are introducing this."* (Morning Walk 'Varnasrama College', March 14, 1974, Vrndavana — Q&A)
+
+## 5. Simple Living, High Thinking & Self-Sufficient Land-Based Communities
 - "By God's arrangement, anyone in any part of the world can live very peacefully if he has some land and a milk cow. There is no need for man to move from one place to another to earn a livelihood, for one can produce food grains locally and get milk from cows. That can solve all economic problems." (`NOI 2, Purport`)
-- Reducing *atyāhāra* (collecting/eating more than needed) and *prayāsa* (unnecessary endeavor) so human intelligence is freed for God consciousness (`NOI 2, Purport`).
+- BTG 1974 (`096_1974_01-67`, p. 10) notes these communities "provide a model for simple living and high thinking" and "can give ISKCON a kind of independence."
 
-## 5. Living in Devotee Association & Staying Strictly Under Guru–Sādhu–Śāstra
-- "One should always think of oneself as a servant of the servant of the *ācāryas,* and thinking this, one should live in the society of Vaiṣṇavas." (`CC Madhya 19.156, Purport`)
-- Avoiding *vaiṣṇava-aparādha* and *guru-avajñā* (`CC Madhya 19.156, Purport`).
-- Checking every teaching and practice against *śāstra* as the center (`CC Madhya 20.352, Purport`).
+## 6. Implementing Kṛṣṇa Consciousness in Everything (Not Mere Renunciation)
+- *"Our position is different. We are trying to implement Kṛṣṇa consciousness in everything."* (1977 Conversations — Q&A)
+- "In all phases of life one has to perform devotional activities under the direction of the spiritual master in order to attain perfection in *bhakti-yoga.*" (`NOI 3, Purport`)
 
-## 6. Spreading the Yuga-dharma: The Hare Kṛṣṇa Mahā-mantra
-- "In this Age of Kali, the only incarnation of Kṛṣṇa is Śrī Caitanya Mahāprabhu, and He introduced the religious duty of Kali-yuga, the chanting of the Hare Kṛṣṇa *mahā-mantra:* Hare Kṛṣṇa, Hare Kṛṣṇa, Kṛṣṇa Kṛṣṇa, Hare HareHare Rāma, Hare Rāma, Rāma Rāma, Hare Hare." (`CC Madhya 20.352, Purport`)
+## 7. Missionary Responsibility & Spreading Culture (Not Money)
+- *"That is the purpose, missionary purpose, here. We come here not to earn some money but to see that this culture is spread."* (1975 Conversations — Q&A)
 
-## 7. Unconditional, Practical Surrender and Training of the Mind
+## 8. Strict Daily Practice, Unflinching Remembrance & Deity Worship
+- "Of all the regulative principles, the spiritual master's order to chant at least sixteen rounds is most essential." (`CC Madhya 22.113, Purport`)
+- "The conclusion is that one must act in such a way that he will always remember Kṛṣṇa, and one must refrain from doing things that make him forget Kṛṣṇa." (`CC Madhya 22.113, Purport`)
 - "The Kṛṣṇa consciousness movement is especially meant for training the mind to be always engaged in Kṛṣṇa's business." (`NOI 8, Purport`)
-- "One should always think himself helpless and should consider Kṛṣṇa the only basis for his progress in life." (`BG 18.66, Purport`)
+- On Deity worship creating "Kṛṣṇa anxiety": *"Therefore Deity worship essential."* (1976 Conversations — Q&A)
 
-## 8. Topics Still to Populate From Letters & Conversations
-Note: Famous letter and conversation instructions (e.g., exact wording of *daiva-varṇāśrama* implementation, "books are the basis", "purity is the force", "your love for me will be shown by how much you cooperate", and *sannyāsa*/GBC management instructions) should be added here **only after** pulling their exact verbatim text and dates from `~/git_projects/vedabase-original/letters/` and `lectures-and-conversations/`.
+## 9. Curing Material Disease With *Prasādam* and Hearing Hare Kṛṣṇa
+- *"To cure their disease, you have to give them prasādam, and give them chance to hear Hare Kṛṣṇa. This is valuable."* (1973 Conversations — Q&A)
+
+## 10. Keeping *Śāstra* at the Center & Spreading the Yuga-dharma
+- "*Śāstra* is the center for all." (`CC Madhya 20.352, Purport`)
+- "In this Age of Kali, the only incarnation of Kṛṣṇa is Śrī Caitanya Mahāprabhu, and He introduced the religious duty of Kali-yuga, the chanting of the Hare Kṛṣṇa *mahā-mantra*" (`CC Madhya 20.352, Purport`)
+
+## 11. Pending Verbatim Letter Extractions
+- Pull full verbatim text from `vedabase-original/letters/` for `letter-to-mandali-bhadra-5` (Jan 20, 1972), `letter-to-tusta-krsna-11` (Jan 9, 1976), `letter-to-trai-4` (Mar 4, 1973), and GBC/cooperation letters listed in `prabhupada/letters-and-btg-index.md`.

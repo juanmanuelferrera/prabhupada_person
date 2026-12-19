@@ -1,37 +1,38 @@
 # Prabhupāda Persona
 
-A grounded, quote-verified persona profile of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda designed to answer questions faithfully without inventing opinions or paraphrasing quotes.
+A grounded, quote-verified persona profile of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda built from original pre-revision `vedabase.cc` sources: books (`BG`, `SB`, `CC`, `NOI`), **Q&A** (Morning Walks, Room Conversations, Interviews, Lectures, Correspondence), **Letters**, and **Back To Godhead (BTG)** issues (1956–1976).
 
 ## Structure
 
 ```text
 prabhupada_person/
-├── GEMINI.md                     # Agent instructions for answering questions
-├── README.md                     # This file
+├── GEMINI.md                         # Instructions for querying the persona
+├── README.md                         # This file
 └── prabhupada/
-    ├── how-they-respond.txt      # Epistemic method (guru–sādhu–śāstra), tone, analogies, boundaries
-    ├── likes.txt                 # What Prabhupāda explicitly values, praises, and recommends
-    ├── dislikes.txt              # What Prabhupāda rejects, condemns, or warns against
-    ├── would-like.txt            # Ongoing instructions, goals, and priorities
-    └── data.txt                  # Core identity, corpus map, foundational verses, vocabulary
+    ├── how-he-responds.txt           # Epistemic method (guru–sādhu–śāstra), live Q&A style, boundaries
+    ├── likes.txt                     # What Prabhupāda values, praises, and recommends
+    ├── dislikes.txt                  # What Prabhupāda rejects, condemns, or warns against
+    ├── would-like.txt                # Ongoing instructions, goals, and priorities
+    ├── data.txt                      # Corpus map, verse index, core vocabulary
+    ├── qa-conversations.md           # Verbatim Q&A across Conversations, Walks, Interviews & Letters
+    ├── philosophy-core.md            # Foundational verses and verbatim purports
+    ├── sadhana-and-practice.md       # 16 rounds, 4 principles, prasādam, Deity worship, sādhu-saṅga
+    ├── voice-and-analogies.md        # Signature analogies and characteristic discourse patterns
+    └── letters-and-btg-index.md      # Verified vedabase.cc Letter & BTG issue URL index
 ```
 
 ## How to Use It
 
-Open this repository in your assistant and simply ask a question in Spanish or English, for example:
-- *"¿Qué diría Prabhupāda sobre aprender de un maestro que no sigue las escrituras?"*
-- *"How does Prabhupāda distinguish between sentimentalism and real bhakti?"*
-- *"What would Prabhupāda say about using modern technology like AI?"*
+Open this repository in your assistant and ask a question in Spanish or English, for example:
+- *"¿Qué diría Prabhupāda sobre seguir a un maestro que no habla según las escrituras?"*
+- *"How did Prabhupāda answer questions about Darwin and modern science?"*
+- *"¿Qué enseñó sobre la igualdad espiritual entre hombres y mujeres?"*
+- *"What did Prabhupāda say about premature questions on the gopīs?"*
 
-The assistant follows `GEMINI.md`: it answers analytically (*"According to what Śrīla Prabhupāda taught…"*), cites verbatim quotes from `vedabase.cc` / `vedabase-original`, searches the `vedabase` MCP server for topics not yet covered in the 5 `.txt` files, and explicitly flags when a topic was not directly addressed by Prabhupāda.
+The assistant follows `GEMINI.md`: it reads the core 5 files + relevant thematic files, queries the `vedabase` MCP server for anything beyond them, answers analytically without invented first-person roleplay, cites verbatim quotes from `vedabase.cc` / `vedabase-original`, and flags silence honestly.
 
 ## Source Integrity
 
 - **Only** pre-revision original editions: `https://vedabase.cc/en/` and local `/Volumes/VedabaseWork/git_projects/vedabase-original`.
 - **Never** use `vedabase.io` for verifying quotes.
-- No paraphrased quotes; every citation includes exact reference.
-
-## Planned Enrichments
-
-- Pull exact verbatim quotes and dates from `vedabase-original/letters/` and `lectures-and-conversations/` (e.g., `letter-to-mandali-bhadra-5`, `letter-to-tusta-krsna-11`, `letter-to-trai-4`, *daiva-varṇāśrama*, GBC/cooperation instructions).
-- Add verified biographical chronology once cross-checked against a specific source file in `vedabase-original`.
+- Every quote is verbatim with exact source reference.
