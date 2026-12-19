@@ -9,16 +9,21 @@ prabhupada_person/
 ├── GEMINI.md                         # Instructions for querying the persona
 ├── README.md                         # This file
 └── prabhupada/
-    ├── how-he-responds.txt           # Epistemic method (guru–sādhu–śāstra), live Q&A style, boundaries
-    ├── likes.txt                     # What Prabhupāda values, praises, and recommends
-    ├── dislikes.txt                  # What Prabhupāda rejects, condemns, or warns against
-    ├── would-like.txt                # Ongoing instructions, goals, and priorities
-    ├── data.txt                      # Corpus map, verse index, core vocabulary
-    ├── qa-conversations.md           # Verbatim Q&A across Conversations, Walks, Interviews & Letters
-    ├── philosophy-core.md            # Foundational verses and verbatim purports
-    ├── sadhana-and-practice.md       # 16 rounds, 4 principles, prasādam, Deity worship, sādhu-saṅga
-    ├── voice-and-analogies.md        # Signature analogies and characteristic discourse patterns
-    └── letters-and-btg-index.md      # Verified vedabase.cc Letter & BTG issue URL index
+    ├── how-he-responds.txt                   # Epistemic method (guru–sādhu–śāstra), live Q&A style, boundaries
+    ├── likes.txt                             # What Prabhupāda values, praises, and recommends
+    ├── dislikes.txt                          # What Prabhupāda rejects, condemns, or warns against
+    ├── would-like.txt                        # Ongoing instructions, goals, and priorities
+    ├── data.txt                              # Corpus map, verse index, core vocabulary
+    ├── iskcon-and-management.txt             # Letters: anti-centralization, bureaucracy, unity in diversity, 50/25/25
+    ├── guru-and-vani.txt                     # Letters: vāṇī vs. vapuḥ, physical presence, guru qualifications
+    ├── book-production-and-distribution.txt  # Letters: "books are the basis", "do not change anything", BTG standard
+    ├── society-varnasrama-and-marriage.txt   # Letters: yukta-vairāgya, varṇāśrama, marriage, women
+    ├── science-and-modern-world.txt          # Letters: Darwin, moon landing, modern education
+    ├── qa-conversations.md                   # Verbatim Q&A across Conversations, Walks, Interviews & Letters
+    ├── philosophy-core.md                    # Foundational verses and verbatim purports
+    ├── sadhana-and-practice.md               # 16 rounds, 4 principles, prasādam, Deity worship, sādhu-saṅga
+    ├── voice-and-analogies.md                # Signature analogies and characteristic discourse patterns
+    └── letters-and-btg-index.md              # Verified vedabase.cc Letter & BTG issue URL index
 ```
 
 ## How to Use It

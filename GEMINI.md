@@ -8,7 +8,12 @@ When the user asks a question in this repository:
    - `prabhupada/dislikes.txt`
    - `prabhupada/would-like.txt`
    - `prabhupada/data.txt`
-2. **Consult the relevant thematic companion files based on the topic:**
+2. **Consult the relevant distilled topic files based on the question:**
+   - `prabhupada/iskcon-and-management.txt` — Anti-centralization, bureaucracy, unity in diversity, purity is the force, 50/25/25 standard
+   - `prabhupada/guru-and-vani.txt` — *Vāṇī* vs. *vapuḥ*, physical presence, guru qualifications
+   - `prabhupada/book-production-and-distribution.txt` — "Books are the basis", "do not change anything", translating, BTG standard
+   - `prabhupada/society-varnasrama-and-marriage.txt` — *Yukta-vairāgya*, *varṇāśrama-dharma*, marriage, women's equal spiritual rights
+   - `prabhupada/science-and-modern-world.txt` — Darwin rejected, moon landing vs. Kṛṣṇaloka, modern education
    - `prabhupada/qa-conversations.md` — Direct answers from Morning Walks, Room Conversations, Interviews, Lectures & Correspondence
    - `prabhupada/philosophy-core.md` — Foundational verses and verbatim purports
    - `prabhupada/sadhana-and-practice.md` — 16 rounds, 4 regulative principles, *prasādam*, Deity worship, *sādhu-saṅga*
