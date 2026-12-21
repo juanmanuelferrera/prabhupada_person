@@ -46,18 +46,18 @@ Whenever a question goes beyond the distilled files, `GEMINI.md` specifies a two
 
 These same distilled files and reasoning rules also power the live research interface at **`https://vedabase.cc/ask`** (currently behind a private password gate).
 
-### 4. How `vedabase.cc/ask` Uses This Persona (6-Stage Accuracy Engine)
-The web service built on top of these files runs a transparent 6-stage pipeline rather than a generic chatbot:
-1. **Vocabulary & Scope Planner (Cloudflare Workers AI):** Translates modern phrasing (e.g., AI, burnout, contemporary social movements) into Prabhupāda's 1944–1977 terminology and classifies each question as `direct`, `modern_extension`, or `post_1977_controversy`.
-2. **Four-Lane Hybrid Retrieval:** Runs in parallel across Cloudflare Vectorize (`semantic_search`), D1 FTS5 bucketed separately across **Books**, **Letters**, and **Transcripts**, Prabhupāda's curated indexes, and recorded Q&A.
-3. **Anti-Cherry-Picking Fusion (RRF):** Fuses candidates with Reciprocal Rank Fusion and source-diversity quotas (ensuring *śāstra* + letters/conversations and balancing both poles of any doctrinal tension), hydrating full passages from D1.
-4. **Persona-Grounded Synthesis:** Loads `how-he-responds.txt`, `voice-and-analogies.txt`, and topic-matched `.txt` files alongside the hydrated sources to produce four distinct sections:
+### 4. How `vedabase.cc/ask` Uses This Persona (v3 Live Corpus Engine)
+The web service built on top of these files runs a transparent multi-stage streaming pipeline (with **Deep Research** and **Quick Answer** modes) rather than a generic chatbot:
+1. **Vocabulary & Scope Planner + Deep HyDE (Cloudflare Workers AI):** Translates modern phrasing (e.g., AI, burnout, contemporary social movements) into Prabhupāda's 1944–1977 terminology, classifies each question as `direct`, `modern_extension`, or `post_1977_controversy`, and in Deep mode runs a hidden retrieval-only HyDE pass (never shown to the user or passed to synthesis) to surface indirectly worded passages.
+2. **Five-Lane Hybrid Retrieval + Cross-Reference Graph:** Runs in parallel across Cloudflare Vectorize (`semantic_search`), stopword-safe D1 FTS5 bucketed separately across **Books**, **Letters**, and **Transcripts** (plus a `0.5×` Spanish book FTS lane on `/es/ask/`), **Back To Godhead (`BTG_DB`)** with a 2-column OCR corruption filter, recorded **Q&A**, and an isolate-cached `topic_verses.json` + inline purport cross-reference graph.
+3. **Weighted RRF, Authorship Tagging & Edge BGE Reranker:** Fuses lanes with raw-query-protected Reciprocal Rank Fusion, triggers dual-pole balancing only on genuine doctrinal tensions, extracts passage-centered windows around matched terms, tags non-Prabhupāda authorship (e.g., SB 10.14–12 continuations, scholarly forewords, disciple BTG articles), and scores up to 32+ candidates on the edge with `@cf/baai/bge-reranker-base`.
+4. **Persona-Grounded SSE Streaming & Sentence-Indexed Quote Splicing:** Loads `how-he-responds.txt`, `voice-and-analogies.txt`, and topic-matched `.txt` files alongside numbered, speaker-tagged sentences (`Prabhupāda:` vs. disciple/guest turns). The model references exact sentence ranges (`[[quote:ref:start-end]]`), and the Worker splices verbatim pre-revision text directly from D1 in real time while blocking misattributed non-Prabhupāda speaker turns. Answers stream live with an advancing progress meter and four distinct sections:
    - **Core Principle** (analytical summary)
-   - **What Śrīla Prabhupāda Directly Taught** (verbatim 1944–1977 quotes with clickable `vedabase.cc` links and Vāṇī audio links)
+   - **What Śrīla Prabhupāda Directly Taught** (spliced verbatim 1944–1977 quotes with a slide-over Citation Drawer, highlighted passages, `vedabase.cc` links, and inline MP3 playback for 3,526 recorded lectures)
    - **What Would Prabhupāda Say? (Illustrative Projection)** — a visually distinct card clearly labeled as a **projection / inference for deeper understanding, not actual words of Śrīla Prabhupāda**
    - **Scope & Honesty Note** (separating verbatim history from projection and maintaining neutrality on post-1977 institutional controversies)
-5. **Deterministic Quote Verifier (Zero-Hallucination Gate):** Pure code verifies every quote and `[ref]` in the documentary sections character-by-character against D1 before display, triggering an automatic strict retry if any mismatch appears.
-6. **Private-by-Default Saving & Optional Archive:** Questions stay private in the browser by default, with optional buttons to save a private share link or publish a verified Q&A to the shared D1 archive.
+5. **Deterministic Quote & Speaker Verifier (Zero-Hallucination Gate):** Pure code verifies every quote, `[ref]`, and speaker attribution in the documentary sections character-by-character against D1 (and enforces no AI-translated text inside quotation marks on `/es/ask/`), triggering an automatic strict retry if any mismatch appears.
+6. **Multi-Turn Threads & Private-by-Default Archive:** Supports follow-up threads while keeping questions private in the browser by default, with optional buttons to save a private share link or publish a verified Q&A to the shared D1 archive.
 
 ---
 
