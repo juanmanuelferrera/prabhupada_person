@@ -1,0 +1,4 @@
+# Personal saved Q&A sessions from the local GUI (kept private on your Mac)
+gui/saved-sessions.json
+gui/saved-sessions.json.tmp
+.DS_Store
