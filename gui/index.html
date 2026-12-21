@@ -590,6 +590,31 @@
       margin: 1.2em 0;
     }
 
+    .own-words-card {
+      margin: 1.2em 0 0.4em;
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 1px dashed rgba(180, 110, 20, 0.58);
+      background: rgba(217, 145, 50, 0.09);
+    }
+    .own-words-pill {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.67rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(180, 110, 20, 0.16);
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .own-words-card h2, .own-words-card h3 {
+      margin-top: 4px;
+      color: var(--accent);
+      border-bottom: none;
+    }
+
     .qa-trace {
       padding: 0 20px 12px;
     }
@@ -938,6 +963,7 @@
         let inOl = false;
         let inBq = false;
         let inCode = false;
+        let inOwnWords = false;
         let codeBuf = [];
 
         function closeLists() {
@@ -950,6 +976,10 @@
         function closeAll() {
           closeLists();
           closeBq();
+        }
+        function closeOwnWords() {
+          closeAll();
+          if (inOwnWords) { html += '</div>'; inOwnWords = false; }
         }
 
         for (const raw of lines) {
@@ -975,15 +1005,26 @@
             continue;
           }
           if (/^---+$/.test(line) || /^\*\*\*+$/.test(line)) {
-            closeAll();
+            closeOwnWords();
             html += '<hr />';
             continue;
           }
           const hMatch = line.match(/^(#{1,4})\s+(.+)$/);
           if (hMatch) {
-            closeAll();
+            closeOwnWords();
             const lvl = hMatch[1].length;
-            html += `<h${lvl}>${renderInline(hMatch[2])}</h${lvl}>`;
+            const titleTxt = hMatch[2];
+            const isOwnWords = /(prabhup[aā]da would|would prabhup[aā]da|in his own words|qu[eé]\s+(?:dir[ií]a|responder[ií]a)\s+(?:śrīla\s+)?prabhup|con sus propias palabras|illustrative projection|proyecci[oó]n ilustrativa)/i.test(titleTxt);
+            if (isOwnWords) {
+              inOwnWords = true;
+              const isEsHeading = /(qu[eé]|propias palabras|proyecci[oó]n)/i.test(titleTxt);
+              const badge = isEsHeading
+                ? 'PROYECCIÓN ILUSTRATIVA — NO SON PALABRAS HISTÓRICAS REALES DE ŚRĪLA PRABHUPĀDA'
+                : 'ILLUSTRATIVE PROJECTION — NOT ACTUAL HISTORICAL WORDS OF ŚRĪLA PRABHUPĀDA';
+              html += `<div class="own-words-card"><div class="own-words-pill">${esc(badge)}</div><h${lvl}>${renderInline(titleTxt)}</h${lvl}>`;
+            } else {
+              html += `<h${lvl}>${renderInline(titleTxt)}</h${lvl}>`;
+            }
             continue;
           }
           if (line.startsWith('> ')) {
@@ -1013,7 +1054,7 @@
         }
 
         if (inCode) html += `<pre><code>${esc(codeBuf.join('\n'))}</code></pre>`;
-        closeAll();
+        closeOwnWords();
         return html;
       }
 
